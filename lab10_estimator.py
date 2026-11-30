@@ -36,3 +36,4 @@ print("Approx. total backup storage (GB):", backup_total_gb)
 print("Ideal backup transfer time (seconds):", backup_transfer_seconds)
 print("Ideal backup transfer time (minutes):", backup_transfer_minutes)
 print("Ideal backup transfer time (hours);", backup_transfer_hours)
+storage_gb_decimal = total_mb / 1000
